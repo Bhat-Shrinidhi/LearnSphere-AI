@@ -1,0 +1,16 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
+
+# Private configuration
+.env
+
+# Local database
+*.db
+
+# Editor settings
+.vscode/
